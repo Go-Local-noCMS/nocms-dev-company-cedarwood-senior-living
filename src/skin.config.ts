@@ -1,31 +1,14 @@
-export interface SkinConfig {
-  /** Hero layout variant */
-  heroVariant: "video" | "search" | "image" | "simple";
-  /** Decorative divider motif between sections */
-  dividerMotif: "leaf" | "golden-dot" | "line";
-  /** Optional background pattern overlay */
-  backgroundPattern: "leaf-vine" | "grove" | "none";
-  /** Community / brand name */
-  brandName: string;
-  /** Primary tagline */
-  tagline: string;
-  /** Main phone number */
-  phone: string;
-  /** Physical address */
-  address?: string;
-  /** Contact email */
-  email?: string;
-}
+import type { SkinConfig } from "@/lib/skin";
 
-const skinConfig: SkinConfig = {
-  heroVariant: "image",
-  dividerMotif: "line",
-  backgroundPattern: "none",
-  brandName: "Senior Living Community",
-  tagline: "Where Every Day Feels Like Home",
-  phone: "(555) 123-4567",
-  address: "123 Community Drive, Anytown, USA",
-  email: "info@seniorliving.com",
+const config: SkinConfig = {
+  heroVariant: "search",
+  dividerMotif: "golden-dot",
+  backgroundPattern: "grove",
+  brandName: "Golden Grove",
+  tagline: "Where Every Chapter Is Golden",
+  phone: "(800) 555-0123",
+  address: "123 Golden Grove Pkwy",
+  email: "info@goldengrove.com",
 };
 
-export default skinConfig;
+export default config;
